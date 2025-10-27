@@ -1,1 +1,1 @@
-![App Demo](demo.gif)
+![App Demo](Demo.gif)
